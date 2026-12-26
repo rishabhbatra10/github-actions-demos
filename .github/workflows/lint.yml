@@ -6,9 +6,9 @@ on:
 jobs:
   lint:
     name: Lint code
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     steps:
-      - uses: actions/checkout@v7.0.1
+      - uses: useblacksmith/checkout@v1
 
       - name: Lint code
         run: |
