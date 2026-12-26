@@ -17,7 +17,7 @@ jobs:
   # This workflow contains a single job called "build"
   build:
     # The type of runner that the job will run on
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
 
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
@@ -50,11 +50,11 @@ jobs:
         shell: perl {0}
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       # Reference a specific commit (most secure — immutable)
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: useblacksmith/checkout@v1
       # Reference the major version of a release
-      - uses: actions/checkout@v7.0.1
+      - uses: useblacksmith/checkout@v1
       # Reference a specific version
-      - uses: actions/checkout@v7.0.1
+      - uses: useblacksmith/checkout@v1
       # ⚠️ INSECURE — branch refs are mutable and vulnerable to supply chain attacks
       # Reference a branch (demo only — do NOT use in production workflows)
-      - uses: actions/checkout@main
+      - uses: useblacksmith/checkout@v1

@@ -21,10 +21,10 @@ defaults:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
 
     steps:
-      - uses: actions/checkout@v7.0.1
+      - uses: useblacksmith/checkout@v1
       - name: Setup .NET
         uses: actions/setup-dotnet@v6
         with:
@@ -62,7 +62,7 @@ jobs:
   deploy-webapp:
     needs: [build]
     environment: dotnet
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2604
     steps:
       # Checkout code
       - name: Download IaC
